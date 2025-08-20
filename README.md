@@ -1,5 +1,6 @@
 # kagi-server MCP Server
 
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/ac3xx/mcp-servers-kagi)](https://archestra.ai/mcp-catalog/ac3xx__mcp-servers-kagi)
 [![smithery badge](https://smithery.ai/badge/kagi-server)](https://smithery.ai/protocol/kagi-server)
 MCP server for Kagi API integration
 
